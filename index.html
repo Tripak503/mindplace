@@ -6,6 +6,9 @@
   <meta name="theme-color" content="#140f0c" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon-512.png" />
+  <link rel="apple-touch-icon" href="icon-512.png" />
   <title>Обитель Розуму — Дошка Задач (Alan Wake 2 Style)</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -5229,6 +5232,9 @@
           openVoiceModal(null);
         }
       } catch (e) {}
+      if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+      }
     })();
   </script>
 </body>

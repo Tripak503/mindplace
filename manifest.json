@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Обитель Розуму — Дошка Задач",
+  "short_name": "Обитель Розуму",
+  "description": "Дошка задач у стилі Alan Wake 2 з ШІ-розбором та синхронізацією",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#140f0c",
+  "theme_color": "#140f0c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
